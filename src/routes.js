@@ -19,6 +19,8 @@ import Index from "views/Index.js";
 import Login from "views/examples/Login.js";
 import Proveedor from "views/pages/proveedor/Index";
 import Cliente from "views/pages/cliente/Index";
+import Categoria from "views/pages/categoria/Index";
+import Articulo from "views/pages/articulos/Index";
 
 var routes = [
   {
@@ -47,6 +49,20 @@ var routes = [
     name: "Cliente",
     icon: "ni ni-circle-08",
     component: <Cliente />,
+    layout: "/admin",
+  },
+  {
+    path: "/categoria",
+    name: "Categoria",
+    icon: "ni ni-circle-08",
+    component: <Categoria />,
+    layout: "/admin",
+  },
+  {
+    path: "/articulo",
+    name: "Articulo",
+    icon: "ni ni-circle-08",
+    component: <Articulo />,
     layout: "/admin",
   },
 ];
